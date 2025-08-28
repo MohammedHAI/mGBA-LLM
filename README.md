@@ -1,11 +1,11 @@
-# VLM Agent for playing GBA Games
+# LLM Agent for playing GBA Games
 Inspired by projects like Claude Plays Pokemon and Gemini Plays Pokemon. This is a python program for running an AI Agent that plays GBA games using vision and function calling.
  
 ## Details
 The agent loop is as follows:
 
-1. VLM gets a screenshot of the game
-2. VLM calls a function to perform an action
+1. LLM gets a screenshot of the game
+2. LLM calls a function to perform an action
 3. Emulator performs the action in the game
 
 The system prompt is found in main.py
